@@ -441,6 +441,556 @@
                 src: "https://www.dropbox.com/scl/fi/mvzaciqluutwdqhvy8o8u/040_comopodralajuventud.mp3?rlkey=gya75ctr50n3lcx7pkth7xpil&st=kh04u5qc&dl=0",
                 references: [
                 ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "041 - Un amigo hay más que hermano",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/dznaf0oz2qb0ofmv2i2q1/041_unamigohaymasquehermano.mp3?rlkey=917a6wnfsnluvkoj7w4glg6me&st=qjoachi4&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "042 - Gloria demos al Padre",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/prmk5q9vgn5ol4khzxmok/042_gloriademosalpadre.mp3?rlkey=z8blxsn3yoksufuaxkc1vgwii&st=i9ufjzoc&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "043 - Estad por Cristo firmes",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/s811php0gz67ke2t29u4m/043_estadporcristofirmes.mp3?rlkey=ilxy6c6225c0zxfybgltaalcb&st=33upnes3&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "044 - Tal como soy",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/eso3s80hq8j4p83ig0wck/044_talcomosoy.mp3?rlkey=8i6fk2mepjvfg6d63v4ktzs27&st=xo93q9b5&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "045 - ¿Eres limpio en la sangre?",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/jdv3m6trm295oiy82laco/045_ereslimpioenlasangre.mp3?rlkey=rcs35njox5ey77tlbne8buy70&st=b533gb5d&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "046 - Más blanco que la nieve",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/mu9rblpkbor2ntgz548mb/046_masblancoquelanieve.mp3?rlkey=oj4xzjq0kf0m2d6kjzpwxwjbl&st=fzcnf6jk&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "047 - Dondequiera con Jesús",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/885tzr0bjrvwht07jjyo8/047_dondequieraconjesus.mp3?rlkey=102l10ooxhgp8vf3kqvy563kv&st=20bth2ub&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "048 - Sol de mi ser",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/x5g4butsndjwjvbngm3wq/048_soldemiser.mp3?rlkey=rh35ymequfuj8rvoyje4cmz8h&st=cwzz6mzu&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "049 - En la viña del Señor",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/i59oayq69x0u40bnd524d/049_enlavinadelsenor.mp3?rlkey=02si0r0rma56v0bwv4eswskw7&st=yjwm85gc&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "050 - Te loamos, oh Dios",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/v5rp7gbk39wzfol643dif/050_teloamosohdios.mp3?rlkey=li549dwd8ega14foiml5zvqzy&st=toqm798i&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "051 - Loor al Cordero",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/w25qgc9kjpbzsoxynvbdx/051_looralcordero.mp3?rlkey=j13rbobxl8a3tle9ti9t1q6m7&st=tfeags2o&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "052 - Salvador, mi bien eterno",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/j12wdcju84w41axfeltrz/052_salvadormibieneterno.mp3?rlkey=nwj6aqjwgw2vi56uw4ledoxzi&st=xn24f9cw&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "053 - Loores dad a Cristo el Rey",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/hywuxsvnk5cxq8smn7j68/053_looresdadacristoelrey.mp3?rlkey=dn1nppm7icmems9xrdq183fez&st=0mo2lysr&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "054 - El Señor resucitó",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/ifqaph835jnfvhrfve8j0/054_elsenorresucito.mp3?rlkey=hoo1k0rxt42p6n95ixesuznoz&st=t4sxncdb&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "055 - Jesús es la luz del mundo",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/ydl6bsh5gth0okvyzks8i/055_jesuseslaluzdelmundo.mp3?rlkey=5bocvvhngivopq6nq28xfqryy&st=mtvimwwk&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "056 - Me guía Él",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/4dy2eq5ypkoegtnblde9n/056_meguiael.mp3?rlkey=j3ufjhb3x9rtysdk5ttu2lh9h&st=jv7dr8a4&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "057 - El camino de paz",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/jqt94hg9rpfdypgvk4aun/057_elcaminodepaz.mp3?rlkey=vhjumw8ss33gwxpdq2q1db9l5&st=80252bd4&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "058 - Con los que ya están allá",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/aw0qpt54xfjq13t42ve7l/058_conlosqueyaestanalla.mp3?rlkey=on5cjft4ll63dfgt2p8b0yfwj&st=ta11u1vn&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "059 - La senda de Dios",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/8snny3qsmtir029pkr6zf/059_lasendadedios.mp3?rlkey=3kd1ubz8w0d362ergtn7sk378&st=nimdz737&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "060 - Bienvenidos todos",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/y2mapuk95fmbfw1gm61ff/060_bienvenidostodos.mp3?rlkey=eyet7tixu5rnij8c38lojxvbi&st=a3nl40xq&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "061 - Gloria a ti, Jesús divino",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/mrfyvma1gtuvcnqq7tsit/061_gloriaatijesusdivino.mp3?rlkey=fclzk0qq5s4vsi9ibtvlyj7hl&st=ktw1o4j1&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "062 - Siembra que hicimos",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/1rsx0n1yirgrawd16pc5g/062_siembraquehicimos.mp3?rlkey=ja45bc1ddu17meq51yy8zzwgq&st=ovi0ahko&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "063 - Dime la antigua historia",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/0a0izo98nfos3un3jvgzb/063_dimelaantiguahistoria.mp3?rlkey=cbwvat2vhuixg6lb2k3rn3uey&st=lem8092i&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "064 - Desde los Himalayas",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/1qib8sf1rdwxflbqfm15h/064_desdeloshimalayas.mp3?rlkey=vj6j7pqh0snyjkjoei0qv2zj4&st=cu3oe7pn&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "065 - Allí la puerta franca está",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/7t4b9qfk4c4ixzpf60b62/065_allilapuertafrancaesta.mp3?rlkey=1m8ccicvnftt57vqm0igjuc41&st=kj9mch5z&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "066 - Tentado, no cedas",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/vsjzgzz5b0xobn8fbyfpk/066_tentadonocedas.mp3?rlkey=e34lagucl9spfzpmxwfrpwoqy&st=41uov1pk&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "067 - Oh Dios de mi consuelo",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/7q5ehu2i3oyadztzq7wl5/067_ohdiosdemiconsuelo.mp3?rlkey=je0v4s495w8n9t34crbrhagdn&st=y2h13by1&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "068 - Al salir el sol",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/bxiinhn47t8k3knrcuv09/068_alsalirelsol.mp3?rlkey=n91pbr8kj46psv1iu662cv12j&st=46kvezs7&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "069 - Siguiendo la verdad en amor",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/ek1qnvwgbxd5zkrt915g1/069_siguiendolaverdadenamor.mp3?rlkey=u84euki3yewq1194zwd6q3scx&st=0azqaofy&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "070 - Cuando allá se pase lista",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/17st6wrp04xpq8r87oh9o/070_cuandoallasepaselista.mp3?rlkey=1l4clkl37xktc99u12yn3vqib&st=w7e70iet&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "071 - Santo, Santo, Santo",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/j7dbr9xjz7hszu9oeky0k/071_santosantosanto.mp3?rlkey=3s9fk7z3s5ucskeoprn9veacq&st=ug382vtk&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "072 - Día feliz",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/yja56n0p67w8kps0s04xj/072_diafeliz.mp3?rlkey=ciytqnr5v2ud5ae4xd1u5925j&st=t8qji0cy&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "073 - A Jesucristo ven sin tardar",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/pjlgw8qpk4pf44aby8ud4/073_ajesucristovensintardar.mp3?rlkey=b0pea6b2onvvrbo2dkokj0zz5&st=x27zoheu&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "074 - El nombre de Jesús",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/fk1z1zvehzgca38qszn1r/074_elnombredejesus.mp3?rlkey=um7y50wou2cydbfkcpl6f7165&st=4vreuref&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "075 - De Jesús el nombre guarda",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/vgl3g0qfezj2wqmafa24b/075_dejesuselnombreguarda.mp3?rlkey=qiqg4b408h6bb8vqut5v93u62&st=tj3mb9x5&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "076 - En Jesús, mi Señor",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/0dqqbl379srl2v7rbgdux/076_enjesusmisenor.mp3?rlkey=iceq4cdipxpexnbgr4sbi8zcr&st=3um2h0oy&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "077 - Dulce consuelo",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/d6rfdotevgwpk1ubl0jnx/077_dulceconsuelo.mp3?rlkey=p4cs4s78k68gjqlwp0myjdjd7&st=1vkw4wg8&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "078 - No me hablaste de Jesús a mí",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/vpyl9aj8jas6i5isa0axf/078_nomehablastedejesusami.mp3?rlkey=nbcdxdbyerlibzyb41yuf1wfv&st=6b0vkpck&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "079 - De la iglesia el fundamento (WIE LIEBLICH)",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/ksgyxzpluruap9d2t5prw/079_delaiglesiaelfundamentoWIE.mp3?rlkey=12d2nq5lx4ybz4cle6twql1h1&st=w0grjtza&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "080 - De la iglesia el fundamento (WEBB)",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/iyz8z0xkg07f451roixhx/080_delaiglesiaelfundamentoWEBB.mp3?rlkey=yh6dfbu0cvu5zw8pgkusleu80&st=9ysbe4wj&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "081 - Más santidad dame",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/67t6ifkjaj9jpsmv0s6sq/081_massantidaddame.mp3?rlkey=kls5s6nzozm7l49y5t573bbus&st=vs9l8mh8&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "082 - Oh, excelsa gracia",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/djvw11mrhb6x2pqtfvomy/082_ohexcelsagracia.mp3?rlkey=epshjchhoppww9moxd81tndmp&st=o7e7sa0o&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "083 - Oh, ven sin tardar",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/7xr4adrha56r4dl5x5l0e/083_ohvensintardar.mp3?rlkey=o83cp8xbgpap81t1plu6ezg0j&st=qwud01ib&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "084 - Crea en mí, oh Dios",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/66tvyegxciy11er3lk6gh/084_creaenmiohdios.mp3?rlkey=zlznjoeakh6gajor3htuf6dfo&st=xhfrgt84&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "085 - En los brazos de mi Salvador",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/y2f38r9g84b7zb2t03gdb/085_enlosbrazosdemisalvador.mp3?rlkey=fedlbi57euy1jdikvno4mxqof&st=fb6cmc5e&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "086 - Trabajad",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/0neb9t9vfz54wd5tg8hnj/086_trabajad.mp3?rlkey=563uw95m29yu3pwijx73xw1ty&st=eskbhfoq&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "087 - Cantad alegres al Señor",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/z65my66cn4w5ia9ybk65g/087_cantadalegres.mp3?rlkey=2qwstidaqfga6p41n6fydf8vn&st=pwkovi4g&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "088 - Escuchad, Jesús nos dice",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/699eslgtrufvlicq19es2/088_escuchadjesusnosdice.mp3?rlkey=uqnd6eh7fvk4eaafascd4w5jy&st=qp79q3xr&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "089 - ¿Te sientes casi resuelto ya?",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/2ux13aup7in961jo3wl94/089_tesientescasiresueltoya.mp3?rlkey=1x2z3kjb7lveqjrlu8g2uqurs&st=tb38p5k3&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
+            },
+            {
+                title: "090 - Cuando andemos con Dios",
+                artist: "Cantos De Los Santos",
+				allowDownload: true,
+                temas: [],
+				// ¡NUEVO!: Añade aquí el enlace a tu imagen o tu PDF. 
+        		partitura: "",
+                src: "https://www.dropbox.com/scl/fi/ytymu56apltvdcdw6vqzo/090_cuandoandemoscondios.mp3?rlkey=kvowg7cxsycyr2pb1ia1r4adv&st=b30m6ktq&dl=0",
+                references: [
+                ] // {hymnal: "himnario ...", number: "00"} Array vacío si no hay referencias
             }
             
         ];
